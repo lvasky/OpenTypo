@@ -54,6 +54,7 @@
   overflow-wrap: anywhere;
 }
 .nomo-table-scroll code,
+.nomo-export .nomo-table-scroll code.inline-code,
 .nomo-table-scroll .pm-inline-source-code {
   white-space: break-spaces;
   overflow-wrap: anywhere;
